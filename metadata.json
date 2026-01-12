@@ -1,0 +1,7 @@
+{
+  "name": "nano banana",
+  "description": "A professional AI-driven filmmaking storyboard tool for generating cinematic shot sequences and asset analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
